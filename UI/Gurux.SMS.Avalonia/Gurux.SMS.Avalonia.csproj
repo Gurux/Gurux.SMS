@@ -6,7 +6,7 @@
     <Authors>Gurux Ltd</Authors><Company>Gurux Ltd</Company><Description>Avalonia settings editor for Gurux SMS media.</Description><PackageLicenseExpression>GPL-2.0-only</PackageLicenseExpression><PackageReadmeFile>README.md</PackageReadmeFile>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="Avalonia" Version="12.1.6" />
+    <PackageReference Include="Avalonia" Version="12.2.1" />
     <ProjectReference Include="../../Development/Gurux.SMS.csproj" />
 
     <ProjectReference Include="../../../Gurux.Serial/UI/Gurux.Serial.Avalonia/Gurux.Serial.Avalonia.csproj" Condition="'$(UsePublishedGuruxPackages)' != 'true'" />
@@ -31,6 +31,6 @@
     <EmbeddedResource Remove="Tests/**;tests/**" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="Gurux.Common" Version="$(GuruxCommonVersion)" />
+    <PackageReference Include="Gurux.Common" Version="9.0.2612.1001" />
   </ItemGroup>
 </Project>
